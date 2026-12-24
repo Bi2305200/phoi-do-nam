@@ -1,0 +1,102 @@
+{
+  "scenes": [
+    {
+      "left": "vong-tay.png",
+      "right": "vong-tay.png",
+      "left_rect": [
+        2,
+        2,
+        282,
+        683
+      ],
+      "right_rect": [
+        288,
+        2,
+        282,
+        683
+      ],
+      "seconds": 3.73,
+      "text": "Mặc sơ mi trắng, anh em thử đeo một chiếc vòng mảnh xem.",
+      "motion": true
+    },
+    {
+      "left": "vong-tay.png",
+      "right": "vong-tay.png",
+      "left_rect": [
+        32,
+        79,
+        172,
+        410
+      ],
+      "right_rect": [
+        323,
+        92,
+        195,
+        467
+      ],
+      "seconds": 3.73,
+      "text": "Xắn tay áo một nếp, vừa đủ để lộ bông hoa nhỏ trên cổ tay.",
+      "motion": true
+    },
+    {
+      "left": "vong-tay.png",
+      "right": "vong-tay.png",
+      "left_rect": [
+        574,
+        2,
+        282,
+        683
+      ],
+      "right_rect": [
+        860,
+        2,
+        282,
+        683
+      ],
+      "seconds": 3.74,
+      "text": "Áo denim dày, mình chọn vòng mắt xích to hơn một chút.",
+      "motion": true
+    },
+    {
+      "left": "vong-tay.png",
+      "right": "vong-tay.png",
+      "left_rect": [
+        2,
+        689,
+        282,
+        683
+      ],
+      "right_rect": [
+        288,
+        689,
+        282,
+        683
+      ],
+      "seconds": 3.73,
+      "text": "Với sơ mi màu kem, thử phối dây da nâu cùng tông thắt lưng.",
+      "motion": true
+    },
+    {
+      "left": "vong-tay.png",
+      "right": "vong-tay.png",
+      "left_rect": [
+        574,
+        689,
+        282,
+        683
+      ],
+      "right_rect": [
+        860,
+        689,
+        282,
+        683
+      ],
+      "seconds": 2.07,
+      "text": "Áo đen, vòng bản trơn. Anh em chọn kiểu nào?",
+      "motion": true
+    }
+  ],
+  "music": "",
+  "voice": "",
+  "level": 0.86
+}

@@ -1,0 +1,30 @@
+Ghi chép dựng video · Phối đồ nam
+
+Vì sao video vòng tay vẫn trông giả?
+
+Đã thử 5 bản dựng. Giọng đọc vẫn nghe như quảng cáo, còn chiếc vòng thì bóng như nhựa. Cần sửa cả lời mở đầu lẫn cảnh đeo vòng trong 3 giây đầu tiên.
+
+Mình đã làm công cụ Phối Đồ Nam để ghép cảnh, căn lời và xuất video dọc. Với video mẫu của @phodonam, mình chỉ xem được phần xem trước nên chưa đối chiếu được giọng và chuyển động gốc.
+
+BA LẦN THỬ
+
+1. Ảnh tĩnh và nhạc
+Hai bản đầu đặt ảnh vòng cạnh ảnh đeo. Ảnh phóng to chậm, không có lời, nhìn như đang lướt album.
+
+2. Vòng 3D và giọng AI
+Hai bản tiếp theo có chuyển động, nhưng cổ tay cứng và kim loại quá bóng. Câu “Con trai đeo vòng hoa? Khoan, nhìn lên tay đã” bị gằn ở chữ “khoan”.
+
+3. Đổi giọng, hạ nhạc
+Thử 8 giọng nam trên VieNeu-TTS rồi chọn Xuân Vĩnh. Câu “Mới nhìn, mình cũng tưởng cái vòng này hơi điệu” vẫn nghe như đọc kịch bản. Ghép ảnh AI với vòng 3D vẫn lộ nét giả.
+
+BẢN SAU SẼ SỬA GÌ?
+
+0–3 giây — Quay vòng thật trên tay, xoay cổ tay nhẹ. Thử hỏi “Đeo vòng hoa với sơ mi trắng, có điệu quá không?”
+
+3–6 giây — Quay sát bông hoa và nụ bên cửa sổ để thấy bóng đổ trên da.
+
+6–10 giây — Lùi máy, kéo nhẹ tay áo để thấy chiếc vòng đi cùng sơ mi trắng.
+
+Thu giọng người thật trong một lượt. Tắt nhạc để nghe nhịp nói. Sau đó tắt tiếng xem riêng 3 giây đầu, kiểm tra xem đã nhìn rõ vòng trên tay chưa.
+
+Nếu chỉ sửa một thứ trong 3 giây đầu, bạn sẽ đổi câu nói hay góc quay? Vì sao?

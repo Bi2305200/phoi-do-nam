@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Title,Segoe UI,88,&H00FBFAF7,&H00C0EEFF,&H600B0705,&H77080403,1,0,0,0,100,100,-1,0,1,1.8,3.5,5,0,0,0,1
+Style: Italic,Georgia,123,&H0099D3FF,&H00C0EEFF,&H80000000,&H84000000,0,1,0,0,100,100,-2,0,1,0.7,2,5,0,0,0,1
+Style: Note,Segoe UI,65,&H00FBFAF7,&H00C0EEFF,&H300D0705,&H64080403,1,0,0,0,100,100,0,0,1,2.4,3,5,0,0,0,1
+Style: Red,Segoe UI,70,&H00F3F9FF,&H00C0EEFF,&H60000000,&H77080403,1,0,0,0,100,100,-1,0,1,0,0,4,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:01.37,Red,,0,0,0,,{\move(131,1364,131,1364,0,142)\fs69\fad(0,52)\blur0.85}Con trai đeo
+Dialogue: 1,0:00:00.00,0:00:01.37,Red,,0,0,0,,{\move(131,1455,131,1443,0,142)\fs79\fad(0,52)\blur0.85}{\c&H98D8FF&}vòng hoa?
+Dialogue: 1,0:00:01.37,0:00:03.68,Red,,0,0,0,,{\move(131,1378,131,1364,0,142)\fs66\fad(48,52)\blur0.85}Khoan…
+Dialogue: 1,0:00:01.80,0:00:03.68,Red,,0,0,0,,{\move(131,1457,131,1443,0,142)\fs74\fad(48,52)\blur0.85}Nhìn {\c&H98D8FF&}lên tay{\c&HFAFBFF&} đã.
+Dialogue: 1,0:00:03.74,0:00:05.61,Red,,0,0,0,,{\move(131,1378,131,1364,0,142)\fs66\fad(48,52)\blur0.85}Một bên là {\c&H98D8FF&}nụ.
+Dialogue: 1,0:00:04.66,0:00:05.61,Red,,0,0,0,,{\move(131,1456,131,1442,0,142)\fs66\fad(48,52)\blur0.85}Một bên là {\c&H98D8FF&}hoa.
+Dialogue: 1,0:00:05.64,0:00:09.30,Red,,0,0,0,,{\move(131,1378,131,1364,0,142)\fs67\fad(48,52)\blur0.85}Sơ mi trắng
+Dialogue: 1,0:00:06.34,0:00:09.30,Red,,0,0,0,,{\move(131,1456,131,1442,0,142)\fs67\fad(48,52)\blur0.85}Xắn nhẹ {\c&H98D8FF&}một nếp.
+Dialogue: 1,0:00:09.34,0:00:11.25,Red,,0,0,0,,{\move(131,1378,131,1364,0,142)\fs68\fad(48,52)\blur0.85}Đấy!
+Dialogue: 1,0:00:09.84,0:00:11.25,Red,,0,0,0,,{\move(131,1456,131,1442,0,142)\fs68\fad(48,52)\blur0.85}Còn thấy {\c&H98D8FF&}điệu{\c&HFAFBFF&} không?
+Dialogue: 1,0:00:11.32,0:00:13.12,Red,,0,0,0,,{\move(131,1378,131,1364,0,142)\fs64\fad(48,52)\blur0.85}Vòng hoa
+Dialogue: 1,0:00:11.52,0:00:13.12,Red,,0,0,0,,{\move(131,1457,131,1443,0,142)\fs72\fad(48,52)\blur0.85}{\c&H98D8FF&}hay vòng trơn?

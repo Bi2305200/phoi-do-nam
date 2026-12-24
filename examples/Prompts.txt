@@ -1,0 +1,37 @@
+BỘ ẢNH MINH HỌA • IMAGEGEN TÍCH HỢP TRONG CODEX
+
+Câu lệnh gợi ý khi đã có ảnh sản phẩm thật
+
+Dùng ảnh mình gửi làm chuẩn duy nhất cho sản phẩm. Tạo một ảnh dọc chụp cận cảnh cổ tay của người mẫu nam trưởng thành mặc sơ mi trắng và đeo đúng vòng này. Giữ kích thước tương đối, số mắt xích, màu, khóa, họa tiết và chiều đeo. Ánh sáng cửa sổ mềm, nền tối, đặt vòng giữa ảnh để cắt được khung 540 × 1280. Không chèn chữ. Nếu chi tiết nào bị che khuất, chọn góc chụp tránh phải suy diễn.
+
+Các câu lệnh đã dùng cho bản mẫu
+
+01   vong-tay.png
+
+Create one high-resolution retail lookbook contact sheet in portrait format, overall aspect 5:6, ideally 2048x2432. FOUR equal-size photographic diptychs in a perfect 2 by 2 grid. Each diptych contains TWO tightly composed fashion photographs side by side. EXACT geometry: 4 vertical columns each equal width, 2 horizontal rows each equal height, EIGHT full-bleed narrow vertical photos, no gaps, no borders, no margins, no graphic design, absolutely no letters, no text or logos. Each cell is a very tall narrow rectangle. Each pair shows the SAME bracelet first as product, then worn. Elegant men's jewelry editorial, realistic photographic macro detail, bright directional studio light, interesting fabric folds lit from the side, warm skin contrasting with metallic silver details, premium Vietnamese men's accessories. Only the wrist and forearm of an adult male model in each worn shot, cropped before fingers, no face. Each bracelet is fully contained and centered at mid-height in its own cell, include margin on both sides so the bracelet is easily visible.
+TOP ROW from left to right:
+1. A single slender polished silver open cuff with a small elegant sculpted five-petal silver blossom and golden center on one tip, a bud on the other, standing at an angle on rich folded black velvet, visible oval, sparkling metal edges.
+2. That very same silver flower cuff on a man's warm tan wrist, crisp white dress shirt with one white button, hand raised near his chest.
+3. A substantial polished silver curb chain bracelet, lying in a graceful oval on dark graphite stone.
+4. The same chunky interlocking curb bracelet on a man's wrist next to the seam of a washed indigo denim jacket, dark blurred background.
+BOTTOM ROW from left to right:
+1. A brown braided leather double wrap bracelet with a minimalist brushed steel magnetic clasp, loosely coiled on warm sand linen.
+2. Same brown leather double wrap with steel clasp worn with cream linen sleeve against a warm camel background.
+3. One minimalist wide sleek brushed silver flat open cuff, no ornament, on deep bordeaux velvet. Dramatic lighting.
+4. Identical flat brushed silver cuff on man's wrist with black shirt, warm brown skin, black background, high contrast.
+Make all eight images distinct photographic shots in equal rectangles, expensive tactile textures and sharply focused bracelets. No other jewelry, no watches, no people in the product-only panels.
+
+02   can-canh.png • Tham chiếu vong-tay.png
+
+Make a NEW portrait photograph sheet using just the delicate flower bracelet visible in the TOP LEFT pair of photos of the reference. It has a slender polished silver open band, sculpted five silver petals with textured veins and a tiny gold textured center on one end, and a closed elongated silver flower bud on the other end. Preserve that exact piece of jewelry, proportions and silhouette. Discard every other product and garment of the reference. This is one 9:16 tall campaign sheet with EXACTLY TWO full bleed photographs stack vertically, equal height, the boundary precisely at the middle, no margins or line.
+TOP HALF: A premium Vietnamese menswear campaign close photograph of the same adult man's wrist emerging from the cuff of a white dress shirt, wearing the identical slender five petal floral open cuff. The forearm comes from the upper left going down right. His relaxed hand rests on a smooth black marble table, buttons on a wide white cuff, natural light, subtle film quality, bracelet and skin sharply focused. Both the slightly separated flower and the bud sit together on top of the wrist. Crop tightly on wrist, with bracelet centered well within the middle 60% of the picture.
+BOTTOM HALF: Luxury jewelry still life of exactly the same one polished silver bracelet, fully visible, laid flat on finely folded black satin cloth with a glancing light from a tall window showing silver reflections and the tiny gold center of the five-petal blossom, long thin polished band and a separate silver bud on its opposite end, central oval, breathing room around all four sides. Moody high contrast with tactile material detail.
+This layout is precisely two near-square editorial photos stacked vertically in a 9:16 portrait. No panels left and right. No type, no words, no logos, no drawn elements or graphic design.
+
+03   nen.png • Nền có sẵn trong ứng dụng
+
+Generate one wide photographic background, very wide 16:9 horizontal. Fine art still life, a row of elegant near-black lacquered chess pieces lined up on a glossy checkered chessboard in an extremely dark wine red studio. Cinematic close-up at chessboard level. The king and knight to the lower right catch faint vermilion rim highlights, barely visible rook and pawns across the lower left. Background fades into dark oxblood haze, upper half of the frame is empty deep red velvet darkness. Low contrast, duotone flat burgundy red and darker red only, no white, no other hues. This is a subtle texture for a fashion movie title. No graphic shapes, no text, no letters, no humans, no border.
+
+04   co-tay.png • Dùng phần ảnh vòng trên vải đen của can-canh.png làm chuẩn
+
+Make a completely new portrait 9:16 fashion campaign photograph. Only use the jewelry from the BOTTOM still life of the reference as product identity: one thin open polished silver wire cuff terminating in one sculpted five-petal flower with subtle raised gold center and one sculpted silver bud across the gap. Single shot. New angle. Closeup from directly above of an adult man's forearm extending perfectly VERTICALLY through the center of the photograph, warm medium tan skin, with an ivory white cotton button cuff at the bottom of the frame. The hand is up at the top edge cropped before fingers. The forearm and wrist are VERTICAL. The bracelet is HORIZONTAL across the wrist, parallel to the horizontal edge of the photograph. The band is a thin silver line coming all the way from the left edge of the wrist to the small flower in the middle of the wrist; to its right is a gap, then the smaller silver bud with a continuous thin silver band reaching all the way to the right edge of the wrist and curving out of sight behind the arm. It reads as one physical real bangle cleanly wrapping around the arm. Front-on centered symmetrical jewelry framing with the flower at the very center of the photo. Fill about 68% of frame width with the wrist. Soft out-of-focus dark charcoal background. Dramatic, natural evening window light, subtle grain, fine details, realistic skin texture. No graphics, no text, no collage, no split screen.
