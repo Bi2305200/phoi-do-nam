@@ -1,0 +1,8 @@
+torch==2.15.0
+diffusers==0.43.0
+sentencepiece==0.2.3
+safetensors==0.8.0
+gguf==0.19.0
+numpy==2.5.5
+numba==0.68.1
+requests==2.34.2

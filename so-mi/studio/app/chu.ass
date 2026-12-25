@@ -1,0 +1,46 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Basic,Arial,50,&H00E8F1FD,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:02.10,Basic,,0,0,0,,{\an8\pos(540,795)\fnArial\fs41\b1\fsp9\1c&HE8F1FD&}SƠ MI SỌC
+Dialogue: 1,0:00:00.10,0:00:02.10,Basic,,0,0,0,,{\an8\move(540,874,540,850,0,190)\fad(130,0)\fnGeorgia\fs92\b0\fsp0\1c&HE8F1FD&}Một áo, hai cách mặc
+Dialogue: 0,0:00:00.20,0:00:02.10,Basic,,0,0,0,,{\pos(454,990)\1c&HE8F1FD&\p1}m 0 0 l 172 0 172 5 0 5
+Dialogue: 0,0:00:02.10,0:00:04.27,Basic,,0,0,0,,{\pos(0,1270)\1c&H20117D&\p1}m 0 0 l 1080 0 1080 650 0 650
+Dialogue: 0,0:00:02.10,0:00:04.27,Basic,,0,0,0,,{\pos(0,1265)\1c&HE8F1FD&\p1}m 0 0 l 1080 0 1080 5 0 5
+Dialogue: 0,0:00:02.10,0:00:04.27,Basic,,0,0,0,,{\pos(70,1331)\1c&H8CBAFA&\p1}m 0 0 l 4 0 4 192 0 192
+Dialogue: 1,0:00:02.10,0:00:04.27,Basic,,0,0,0,,{\an7\move(105,1336,105,1321,0,190)\fad(130,0)\fnArial\fs33\b1\fsp4\1c&H8CBAFA&}CÁCH  01
+Dialogue: 1,0:00:02.17,0:00:04.27,Basic,,0,0,0,,{\an7\move(103,1389,103,1367,0,190)\fad(130,0)\fnGeorgia\fs88\b0\fsp0\1c&HE8F1FD&}Khoác ngoài
+Dialogue: 1,0:00:02.23,0:00:04.27,Basic,,0,0,0,,{\an7\move(107,1492,107,1474,0,190)\fad(130,0)\fnSegoe UI\fs50\b0\fsp0\1c&HE8F1FD&}Áo thun trắng  /  Quần kaki be
+Dialogue: 0,0:00:04.27,0:00:06.40,Basic,,0,0,0,,{\pos(62,1330)\1c&H20117D&\p1}m 0 0 l 445 0 445 58 0 58
+Dialogue: 1,0:00:04.27,0:00:06.40,Basic,,0,0,0,,{\an7\pos(80,1340)\fnArial\fs33\b1\fsp3\1c&HE8F1FD&}01    /    CUỐI TUẦN
+Dialogue: 0,0:00:04.27,0:00:06.40,Basic,,0,0,0,,{\pos(62,1388)\1c&HE8F1FD&\p1}m 0 0 l 445 0 445 72 0 72
+Dialogue: 1,0:00:04.30,0:00:06.40,Basic,,0,0,0,,{\an7\move(79,1405,79,1395,0,190)\fad(130,0)\fnSegoe UI\fs47\b1\fsp0\1c&H211C16&}Mở cúc áo
+Dialogue: 0,0:00:06.40,0:00:08.53,Basic,,0,0,0,,{\pos(62,1330)\1c&H20117D&\p1}m 0 0 l 445 0 445 58 0 58
+Dialogue: 1,0:00:06.40,0:00:08.53,Basic,,0,0,0,,{\an7\pos(80,1340)\fnArial\fs33\b1\fsp3\1c&HE8F1FD&}01    /    CHI TIẾT
+Dialogue: 0,0:00:06.40,0:00:08.53,Basic,,0,0,0,,{\pos(62,1388)\1c&HE8F1FD&\p1}m 0 0 l 445 0 445 72 0 72
+Dialogue: 1,0:00:06.43,0:00:08.53,Basic,,0,0,0,,{\an7\move(79,1405,79,1395,0,190)\fad(130,0)\fnSegoe UI\fs47\b1\fsp0\1c&H211C16&}Xắn tay hai nếp
+Dialogue: 0,0:00:08.53,0:00:10.70,Basic,,0,0,0,,{\pos(0,1270)\1c&H20117D&\p1}m 0 0 l 1080 0 1080 650 0 650
+Dialogue: 0,0:00:08.53,0:00:10.70,Basic,,0,0,0,,{\pos(0,1265)\1c&HE8F1FD&\p1}m 0 0 l 1080 0 1080 5 0 5
+Dialogue: 0,0:00:08.53,0:00:10.70,Basic,,0,0,0,,{\pos(70,1331)\1c&H8CBAFA&\p1}m 0 0 l 4 0 4 192 0 192
+Dialogue: 1,0:00:08.53,0:00:10.70,Basic,,0,0,0,,{\an7\move(105,1336,105,1321,0,190)\fad(130,0)\fnArial\fs33\b1\fsp4\1c&H8CBAFA&}CÁCH  02
+Dialogue: 1,0:00:08.60,0:00:10.70,Basic,,0,0,0,,{\an7\move(103,1389,103,1367,0,190)\fad(130,0)\fnGeorgia\fs88\b0\fsp0\1c&HE8F1FD&}Sơ vin
+Dialogue: 1,0:00:08.67,0:00:10.70,Basic,,0,0,0,,{\an7\move(107,1492,107,1474,0,190)\fad(130,0)\fnSegoe UI\fs50\b0\fsp0\1c&HE8F1FD&}Quần tây xám  /  Thắt lưng đen
+Dialogue: 0,0:00:10.70,0:00:12.83,Basic,,0,0,0,,{\pos(62,1330)\1c&H20117D&\p1}m 0 0 l 445 0 445 58 0 58
+Dialogue: 1,0:00:10.70,0:00:12.83,Basic,,0,0,0,,{\an7\pos(80,1340)\fnArial\fs33\b1\fsp3\1c&HE8F1FD&}02    /    ĐI LÀM
+Dialogue: 0,0:00:10.70,0:00:12.83,Basic,,0,0,0,,{\pos(62,1388)\1c&HE8F1FD&\p1}m 0 0 l 445 0 445 72 0 72
+Dialogue: 1,0:00:10.73,0:00:12.83,Basic,,0,0,0,,{\an7\move(79,1405,79,1395,0,190)\fad(130,0)\fnSegoe UI\fs47\b1\fsp0\1c&H211C16&}Cài cúc tay áo
+Dialogue: 0,0:00:12.83,0:00:15.00,Basic,,0,0,0,,{\pos(0,1406)\1c&H20117D&\p1}m 0 0 l 1080 0 1080 514 0 514
+Dialogue: 0,0:00:12.83,0:00:15.00,Basic,,0,0,0,,{\pos(0,1402)\1c&HE8F1FD&\p1}m 0 0 l 1080 0 1080 4 0 4
+Dialogue: 1,0:00:12.83,0:00:15.00,Basic,,0,0,0,,{\an8\move(270,1449,270,1435,0,190)\fad(130,0)\fnArial\fs35\b1\fsp2\1c&HE8F1FD&}01    KHOÁC NGOÀI
+Dialogue: 1,0:00:12.83,0:00:15.00,Basic,,0,0,0,,{\an8\move(810,1449,810,1435,0,190)\fad(130,0)\fnArial\fs35\b1\fsp2\1c&HE8F1FD&}02    SƠ VIN
+Dialogue: 1,0:00:12.93,0:00:15.00,Basic,,0,0,0,,{\an8\move(540,1522,540,1502,0,190)\fad(130,0)\fnGeorgia\fs76\b0\fsp0\1c&HE8F1FD&}Bạn chọn cách nào?

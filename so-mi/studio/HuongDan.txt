@@ -1,0 +1,66 @@
+PHỐI ĐỒ NAM    /    XƯỞNG VIDEO DỌC
+────────────────────────────────────────────
+
+MỞ ỨNG DỤNG
+Mở PhoiDoNam.exe hoặc chạy MoStudio.cmd trong gói mã nguồn. Cả hai đều cần FFmpeg và FFprobe trong PATH.
+Hai mục đầu chạy trên máy, không yêu cầu tài khoản. Bấm Mở thư mục thành phẩm để xem kết quả. Bản EXE lưu ở %USERPROFILE%\PhoiDoNam\ThanhPham.
+Tệp đầu vào vẫn được giữ nguyên. Chọn nhạc mẫu 15 giây, âm thanh bạn có quyền dùng hoặc Tắt tiếng.
+Ứng dụng không tự đăng TikTok. Không có nhạc trích từ clip tham khảo.
+
+01    DỰNG THEO MẪU
+• Chọn kiểu 15 giây để chuyển giữa khung so sánh, toàn thân và chi tiết.
+• Chọn kiểu 17 giây để giữ màn hình chia đôi và 5 đoạn chữ trên nền đỏ.
+• Nhấn Thay ở mỗi dòng để đưa ảnh hoặc video dọc của bạn vào. Thứ tự gợi ý
+  1. Sản phẩm treo trên móc, bố cục cân giữa.
+  2. Người mẫu mặc cách thứ nhất, thấy cả đầu và giày.
+  3. Cận cổ tay, nếp vải hoặc chi tiết đáng mua.
+  4. Người mẫu mặc cách thứ hai, cùng góc máy.
+• Bấm Sửa chữ trên phim, viết ngắn tương đương câu mẫu, rồi Xuất video. Kiểm tra chữ dài trên điện thoại.
+• Mỗi vị trí trống dùng ảnh mẫu. Các thay đổi ảnh và chữ chỉ giữ trong phiên đang mở.
+• Mẫu 15 giây dùng các đoạn chuyển động khoảng 2,1 giây xen với ảnh so sánh lấy giữa đoạn. Nên cấp clip 4–6 giây.
+  Mẫu 17 giây giữ một số khung để đọc chữ. Clip ngắn được giữ khung cuối. Nhạc 15 giây để lặng hai giây cuối ở mẫu này.
+• Bộ ảnh Anh là minh họa AI. Không dùng để cam kết màu, phom hay chất liệu hàng thật.
+  Hai mẫu phối hợp hình thức so sánh của @phodonam và chủ đề sơ mi của @winnn.06.
+  TikTok chỉ cấp ảnh bìa và ảnh xem trước động. Nhịp cắt tiếp theo là đề xuất riêng.
+
+02    TỰ CẮT CLIP
+• Thêm nhiều video quay thật hoặc clip AI. Dùng Lên, Xuống để xếp cảnh. Chọn thời lượng tối đa, nhấn Tự cắt và xuất.
+• Phần mềm tạo bản phân tích 10 hình/giây, nhận diện đổi cảnh bằng PySceneDetect, đo sáng, nét và chuyển động bằng OpenCV.
+  Mỗi cảnh giữ tối đa 3,2 giây. Cảnh gần như tĩnh có thể được giữ 1,4 giây để xem chi tiết.
+  Cảnh trùng hình rõ rệt được bỏ. Nếu thiếu tư liệu, phim sẽ ngắn hơn mức đã chọn.
+• FFmpeg dựng từ file gốc, xuất MP4 H.264 dọc 1080 × 1920, 30 fps. Cảnh ngang giữ đầy khung trên nền mờ.
+  Tệp CSV đi kèm ghi mốc vào và ra của cảnh nguồn và phim. Tiếng gốc được bỏ ở cả hai chế độ dựng.
+• Kiểm tra ngón tay, khuy áo, đường sọc, bóng và chân chạm sàn. Phần mềm không nhận diện hết lỗi hình thể, sai sản phẩm hoặc sai logo.
+  Nếu một cảnh hỏng, thay riêng clip đó ở mục 01 hoặc bỏ khỏi danh sách ở mục 02.
+
+03    TẠO CHUYỂN ĐỘNG
+Ứng dụng hỗ trợ hai cách dùng Kling 3.0 Pro qua fal. Cả hai đều có thể tính phí. Chỉ bấm xác nhận khi đã xem giá.
+• Ảnh thành clip. Chọn cảnh, đổi sang ảnh dọc 9:16 có người mặc đúng sản phẩm, xem lại mô tả, bấm Tạo một cảnh 4 giây.
+  Mức tham khảo khi tắt âm thanh là 0,112 USD/giây, khoảng 0,448 USD cho 4 giây.
+• Dẫn chuyển động. Thêm động tác bằng video bạn có quyền dùng. Bốn giây đầu, bỏ âm thanh, được gửi kèm ảnh.
+  Mức tham khảo 0,168 USD/giây, khoảng 0,672 USD cho 4 giây. Chỉ dùng cho ảnh có người, thấy mặt và phần cơ thể tương ứng.
+  Mô tả nên khớp động tác trong video. Chọn khung dọc, máy cố định, ánh sáng đều và một động tác mỗi lần.
+  Hãy thử vị trí 02 trước. Chuyển trọng tâm, nghiêng vai nhẹ, một tay trong túi. Nếu sọc vải bị trôi, dùng đoạn quay thật.
+• Đăng nhập hoặc tạo tài khoản tại https://fal.ai/dashboard/keys và tạo khóa loại API cho tài khoản cần dùng.
+  Dán khóa chỉ vào ô ẩn trong ứng dụng. Không gửi khóa qua chat. Ứng dụng cũng đọc biến FAL_KEY nếu đã có.
+  Kết nối plugin trong chat là lựa chọn riêng. Không cần mua ba gói hoặc tạo cả ba tài khoản.
+• Sau xác nhận, ứng dụng gửi tư liệu đã chọn và mô tả tới fal. Ảnh và video được chuẩn hóa dọc, bỏ siêu dữ liệu.
+  Không tự nạp tiền. Giá thực tế do fal quy định. Xem giá trước mỗi lần chạy.
+  Clip tạo thành công được lưu trong Clip và tự điền vào vị trí tương ứng ở mục 01. Hãy bấm Xuất video để dựng phim hoàn chỉnh.
+• Nếu mất kết nối, tìm tệp JSON trong Clip rồi chọn Tải lại từ JSON. Nếu chưa có JSON, kiểm tra lịch sử trên fal trước khi gửi lại.
+  Chưa chạy một tác vụ trả phí trong lúc thiết lập. Khóa API, số dư và kết quả trên tài khoản của bạn chưa được kiểm chứng.
+
+LỰA CHỌN KHÁC
+Runway Gen-4.5 hỗ trợ làm video từ ảnh. Có thể dùng cùng một ảnh, thử một hành động ngắn rồi lấy MP4 về mục 01 hoặc 02.
+Kling AI trực tiếp cũng có công cụ Motion Control. Đừng chạy lại cùng một lệnh trên nhiều nền tảng nếu chưa cần so sánh.
+
+TÀI LIỆU VÀ GIÁ
+https://fal.ai/docs/documentation/setting-up/authentication
+https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video
+https://fal.ai/models/fal-ai/kling-video/v3/pro/motion-control/api
+https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5
+
+CHUYỂN SANG MÁY WINDOWS KHÁC
+Cần Python 3.12 có Tk, py launcher, FFmpeg và FFprobe phiên bản đầy đủ hỗ trợ libass và libx264 trong PATH.
+Với bản mã nguồn, chép cả thư mục studio rồi chạy MoStudio.cmd. Lần đầu cần Internet để cài thư viện Python vào môi trường riêng.
+Không đổi tên các tệp ảnh gốc, hãy dùng nút Thay để chọn tư liệu của bạn.

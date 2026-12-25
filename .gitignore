@@ -53,3 +53,12 @@ __pycache__/
 Thumbs.db
 *.json
 !examples/*.json
+!so-mi/phim/DuAn.json
+!so-mi/ltx/sha256.json
+*.gguf
+*.dl
+so-mi/ltx/gpu/
+so-mi/ltx/rtc/
+so-mi/studio/Clip/
+so-mi/studio/ThanhPham/
+so-mi/phim/Canh-moi/

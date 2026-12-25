@@ -1,0 +1,6 @@
+{
+  "vae.safetensors": "ee5ddcebc0b92d81b8aed9ee43445b7a4e66df1acf180678c5aa40e82f898dc5",
+  "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+  "text.gguf": "88b696cfae098f03bb078cc5944ef03aec1e91ec020a6b016b723a0f0532558c",
+  "ltx.gguf": "a174a20e3de9839e0daae057f7b50ff28d599999909f1a9adfe6ecb8becb19f6"
+}

@@ -1,5 +1,13 @@
 # Phối Đồ Nam
 
+**[Tải ứng dụng Windows](https://github.com/Bi2305200/phoi-do-nam/releases/download/so-mi-v1.0.0/PhoiDoNam.exe)** · **[Dự án kèm tư liệu](https://github.com/Bi2305200/phoi-do-nam/releases/download/so-mi-v1.0.0/PhoiDo-Windows.zip)** · **[Video mẫu](https://github.com/Bi2305200/phoi-do-nam/releases/download/so-mi-v1.0.0/SoMi.mp4)**
+
+## Sơ mi sọc và LTX Video
+
+[Bản mới trong thư mục so-mi](so-mi) có trình tự cắt clip, hai mẫu dựng dọc và công cụ tạo chuyển động từ ảnh bằng LTX. Bản EXE chạy trên Windows x64 và cần FFmpeg cùng FFprobe trong PATH. Phần LTX chạy riêng. Xem [hướng dẫn cài và dựng lại](so-mi/README.md).
+
+## Trình dựng hai khung và các thử nghiệm trước
+
 Công cụ dựng video dọc 9:16 trên Windows bằng Python, Tkinter và FFmpeg. Ghép ảnh hoặc clip sản phẩm với cảnh đeo, thêm chữ tiếng Việt, căn thời lượng và trộn giọng đọc với nhạc nền. Ứng dụng chính xuất MP4 H.264 ở 1080 × 1920, 30 fps. Phần thử nghiệm 3D và VieNeu-TTS chạy riêng ở 60 fps khi dựng video.
 
 **[Đọc nhật ký 5 bản dựng và kế hoạch sửa 10 giây đầu](docs/nhat-ky.txt)** · [Cách dựng bản 3D và thử giọng](docs/thu-nghiem.md)

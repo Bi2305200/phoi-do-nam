@@ -1,0 +1,73 @@
+{
+  "fps": 20,
+  "shots": [
+    {
+      "file": "steps.mp4",
+      "start": 30,
+      "frames": 27,
+      "crop": "crop=288:512:62:218"
+    },
+    {
+      "file": "glass.mp4",
+      "start": 8,
+      "frames": 22
+    },
+    {
+      "file": "cafe.mp4",
+      "start": 0,
+      "frames": 36
+    },
+    {
+      "file": "wall.mp4",
+      "start": 14,
+      "frames": 27
+    },
+    {
+      "file": "layer.mp4",
+      "start": 16,
+      "frames": 40
+    },
+    {
+      "file": "steps.mp4",
+      "start": 0,
+      "frames": 30
+    }
+  ],
+  "captions": [
+    [
+      0,
+      "Ê, quả sơ mi này",
+      "sơ mi"
+    ],
+    [
+      27,
+      "lúc đầu nhìn ảnh",
+      ""
+    ],
+    [
+      48,
+      "tôi cũng nghĩ\nnó hơi dừ đấy.",
+      "hơi dừ"
+    ],
+    [
+      80,
+      "Nhưng mà anh em\ncứ thử mặc",
+      ""
+    ],
+    [
+      108,
+      "với một con\náo phông trơn",
+      "áo phông trơn"
+    ],
+    [
+      133,
+      "bên trong xem.",
+      ""
+    ],
+    [
+      153,
+      "Nhìn khác hẳn luôn.",
+      "khác hẳn"
+    ]
+  ]
+}
